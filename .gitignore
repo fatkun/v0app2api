@@ -1,0 +1,6 @@
+scripts/*
+*.pyc*
+*.log
+.env
+.claude
+docs/AI.md
